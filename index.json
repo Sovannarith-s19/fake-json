@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "name": "Gaming PC Alpha",
+    "brand": "Asus",
+    "price": 1200.00,
+    "cpu": "Intel Core i5-12400F",
+    "ram": "16GB",
+    "storage": "512GB SSD",
+    "image": "https://sgp1.digitaloceanspaces.com/cmk/uploads/product_picture/picture/3923/thumb_Segotep-Alpha-Gaming-PC-Chassis-Matx-Desktop-PC-Case-Support-ATX-Power-Supply-Side-Open-Tempered-Glass-Panel-Unique-CPU-Friendly-Case.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Office Desktop Pro",
+    "brand": "Dell",
+    "price": 800.00,
+    "cpu": "Intel Core i3-12100",
+    "ram": "8GB",
+    "storage": "256GB SSD",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0vTnsrVYNWyio6BgAa7DMNMmZw0bU5MmHfg&s"
+  },
+  {
+    "id": 3,
+    "name": "Creator Studio PC",
+    "brand": "HP",
+    "price": 1500.00,
+    "cpu": "Intel Core i7-12700K",
+    "ram": "32GB",
+    "storage": "1TB SSD",
+    "image": "https://www.gvcomputers.in/cdn/shop/files/Zeb-Argo-Black-pic1.webp?v=1759230435"
+  },
+  {
+    "id": 4,
+    "name": "Budget Build X",
+    "brand": "Acer",
+    "price": 600.00,
+    "cpu": "AMD Ryzen 3 4100",
+    "ram": "8GB",
+    "storage": "512GB HDD",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkZS_Nbi3iOvWK5ly3nBskkzGGifem-ZcR1w&s"
+  },
+  {
+    "id": 5,
+    "name": "Gaming Beast Z",
+    "brand": "MSI",
+    "price": 2000.00,
+    "cpu": "AMD Ryzen 7 5800X",
+    "ram": "32GB",
+    "storage": "1TB SSD",
+    "image": "https://trusttechspace.blr1.cdn.digitaloceanspaces.com/media/lMvTc1BSFJURq3ez62QPvPJUcdnn5i2A9EnwFdXB.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Mini PC Compact",
+    "brand": "Intel",
+    "price": 500.00,
+    "cpu": "Intel Core i5-1135G7",
+    "ram": "8GB",
+    "storage": "256GB SSD",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxZKffrcU4VsvnP3vS8SaHmylU9V5SaTRZQg&s"
+  },
+  {
+    "id": 7,
+    "name": "Workstation Ultra",
+    "brand": "Lenovo",
+    "price": 2500.00,
+    "cpu": "Intel Xeon W-1290",
+    "ram": "64GB",
+    "storage": "2TB SSD",
+    "image": "https://www.superx.sg/assets/products/xk1270-workstation-ultra.png"
+  },
+  {
+    "id": 8,
+    "name": "Student PC Basic",
+    "brand": "Samsung",
+    "price": 450.00,
+    "cpu": "AMD Ryzen 3 3200G",
+    "ram": "8GB",
+    "storage": "256GB SSD",
+    "image": "https://images-cdn.ubuy.co.in/663d246dd18ee536e7203392-toposh-10-1-inch-mini-laptop-computer.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Gaming Pro Max",
+    "brand": "Alienware",
+    "price": 3000.00,
+    "cpu": "Intel Core i9-13900K",
+    "ram": "64GB",
+    "storage": "2TB SSD",
+    "image": "https://storage-asset.msi.com/global/picture/product/product_9_20200204103315_5e38d7ebe1b46.webp"
+  },
+  {
+    "id": 10,
+    "name": "All-in-One PC",
+    "brand": "Apple",
+    "price": 1800.00,
+    "cpu": "Apple M1",
+    "ram": "16GB",
+    "storage": "512GB SSD",
+    "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/desktops/dell/ec27250/media-gallery/white/non-touch/fabric-speaker/desktop-dell-ec27250nt-aio-gy-fbcspk-gallery-1.psd?fmt=png-alpha&pscan=auto&scl=1&hei=320&wid=423&qlt=100,1&resMode=sharp2&size=423,320&chrss=full"
+  }
+]
